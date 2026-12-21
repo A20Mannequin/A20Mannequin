@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A20 Smart Moving Mannequin — bringing the motion of life into fashion retail.">
+  <title>A20 | Smart Moving Mannequin</title>
+  <style>
+    :root{--bg:#0b0b0d;--panel:#141417;--gold:#c9a96e;--gold2:#e1c48b;--muted:#a9a7a1;--white:#f5f2eb}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font-family:Tahoma,Arial,sans-serif;line-height:1.75}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:absolute;top:0;left:0;right:0;z-index:5;border-bottom:1px solid #ffffff18;background:#08080970;backdrop-filter:blur(8px)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font:800 30px Arial,sans-serif;letter-spacing:3px;color:var(--gold)}
+    nav{display:flex;gap:26px;font-size:13px;color:#ddd}nav a:hover{color:var(--gold)}
+    .actions{display:flex;align-items:center;gap:12px}.lang{border:1px solid #ffffff35;background:transparent;color:white;padding:8px 12px;border-radius:4px;cursor:pointer}
+    .hero{min-height:710px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#080809 5%,#080809e8 40%,#08080955 100%),url('assets/hero-placeholder.jpg') center/cover no-repeat}
+    .hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 45%,transparent 0%,#08080955 65%);pointer-events:none}
+    .hero-content{position:relative;z-index:1;padding-top:100px;max-width:650px}
+    .eyebrow{color:var(--gold);letter-spacing:3px;font:600 12px Arial,sans-serif}
+    h1{font:800 clamp(42px,7vw,76px)/1.12 Arial,sans-serif;letter-spacing:1px;margin:18px 0;color:#fff}
+    .hero h2{font-size:clamp(18px,2.4vw,25px);font-weight:500;color:var(--gold2);margin:0 0 15px}
+    p{color:#c5c1b9}.lead{font-size:17px;max-width:530px}
+    .btn{display:inline-block;margin-top:24px;padding:12px 24px;border:1px solid var(--gold);color:var(--gold);font-weight:bold;letter-spacing:1px;font-size:12px;transition:.2s}
+    .btn:hover{background:var(--gold);color:#111}.btn.fill{background:var(--gold);color:#111;margin-inline-start:10px}
+    section{padding:90px 0}.section-label{color:var(--gold);font:600 11px Arial,sans-serif;letter-spacing:3px}
+    h2.section-title{font-size:clamp(28px,4vw,42px);line-height:1.25;margin:12px 0 18px}
+    .intro{max-width:720px;color:#b9b5ad}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+    .card{background:var(--panel);border:1px solid #ffffff12;padding:26px;min-height:190px}
+    .card .num{font:700 28px Arial;color:var(--gold)}.card h3{margin:8px 0 4px;font-size:17px}.card p{font-size:14px;margin:0}
+    .feature{background:linear-gradient(135deg,#171719,#0d0d0f);border-block:1px solid #ffffff12}
+    .feature-layout{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+    .visual-placeholder{min-height:370px;border:1px solid #6d5835;background:linear-gradient(135deg,#28221a,#111 65%);display:flex;align-items:center;justify-content:center;text-align:center;color:#b99a63;padding:30px}
+    .visual-placeholder strong{display:block;font:700 24px Arial;letter-spacing:2px}
+    .specs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:35px}
+    .spec{border-top:1px solid var(--gold);padding:18px 8px}.spec strong{display:block;color:var(--gold);font:700 27px Arial}.spec span{font-size:12px;color:#b9b5ad}
+    .cta{text-align:center;background:radial-gradient(ellipse at center,#252016 0%,#0b0b0d 68%)}
+    footer{border-top:1px solid #ffffff18;padding:28px 0;color:#888;font-size:12px}
+    footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    [dir="ltr"] body{font-family:Arial,Tahoma,sans-serif}[dir="ltr"] nav{font-family:Arial,sans-serif}
+    @media(max-width:760px){.nav{height:68px}nav{display:none}.hero{min-height:650px;background-position:62% center}.hero-content{padding-top:90px}.grid{grid-template-columns:1fr}.feature-layout{grid-template-columns:1fr}.specs{grid-template-columns:repeat(2,1fr)}section{padding:65px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#">A20</a>
+  <nav><a href="#product" data-fa="محصول" data-en="PRODUCT">محصول</a><a href="#technology" data-fa="فناوری" data-en="TECHNOLOGY">فناوری</a><a href="#specs" data-fa="مشخصات" data-en="SPECIFICATIONS">مشخصات</a><a href="#contact" data-fa="تماس" data-en="CONTACT">تماس</a></nav>
+  <div class="actions"><button class="lang" id="langBtn" type="button">EN</button></div>
+</div></header>
+<main>
+  <section class="hero" id="top"><div class="wrap"><div class="hero-content">
+    <div class="eyebrow" data-fa="نسل جدید نمایش در فروشگاه" data-en="A NEW GENERATION OF RETAIL DISPLAY">نسل جدید نمایش در فروشگاه</div>
+    <h1>SMART<br>MOVING<br>MANNEQUIN</h1>
+    <h2 data-fa="حرکت را به دنیای مد بیاورید." data-en="BRING MOTION INTO FASHION.">حرکت را به دنیای مد بیاورید.</h2>
+    <p class="lead" data-fa="A20 با شبیه‌سازی حرکت طبیعی راه رفتن، تجربه‌ای متفاوت از نمایش پوشاک در فروشگاه ایجاد می‌کند." data-en="A20 brings a new dimension to in-store fashion presentation by simulating a natural walking motion.">A20 با شبیه‌سازی حرکت طبیعی راه رفتن، تجربه‌ای متفاوت از نمایش پوشاک در فروشگاه ایجاد می‌کند.</p>
+    <a class="btn" href="#product" data-fa="آشنایی با A20" data-en="DISCOVER A20">آشنایی با A20</a>
+    <a class="btn fill" href="#contact" data-fa="درخواست اطلاعات" data-en="GET IN TOUCH">درخواست اطلاعات</a>
+  </div></div></section>
+
+  <section id="product"><div class="wrap">
+    <div class="section-label">A20 / THE CONCEPT</div>
+    <h2 class="section-title" data-fa="فقط نمایش ندهید؛ توجه را جذب کنید." data-en="DON'T JUST DISPLAY. CAPTURE ATTENTION.">فقط نمایش ندهید؛ توجه را جذب کنید.</h2>
+    <p class="intro" data-fa="A20 یک مانکن متحرک هوشمند برای بوتیک‌ها و فروشگاه‌های مد است؛ محصولی طراحی‌شده تا نگاه مشتری را به لباس و ویترین جلب کند. این بخش پس از دریافت تصاویر واقعی، با عکس‌ها و ویدئوهای خود A20 تکمیل می‌شود." data-en="A20 is a smart moving mannequin concept for boutiques and fashion stores, designed to draw attention to garments and window displays. This section will be updated with authentic A20 photography and video.">A20 یک مانکن متحرک هوشمند برای بوتیک‌ها و فروشگاه‌های مد است؛ محصولی طراحی‌شده تا نگاه مشتری را به لباس و ویترین جلب کند. این بخش پس از دریافت تصاویر واقعی، با عکس‌ها و ویدئوهای خود A20 تکمیل می‌شود.</p>
+    <div class="grid">
+      <article class="card"><div class="num">01</div><h3 data-fa="حرکت طبیعی" data-en="NATURAL MOTION">حرکت طبیعی</h3><p data-fa="شبیه‌سازی حرکت راه رفتن برای نمایش پویاتر پوشاک." data-en="Walking-motion simulation for a more dynamic garment presentation.">شبیه‌سازی حرکت راه رفتن برای نمایش پویاتر پوشاک.</p></article>
+      <article class="card"><div class="num">02</div><h3 data-fa="مصرف پایین انرژی" data-en="LOW POWER CONSUMPTION">مصرف پایین انرژی</h3><p data-fa="مصرف برق تقریبی ۹ تا ۱۰ وات در شرایط کاری اعلام‌شده." data-en="Approximate power consumption of 9–10 watts under stated operating conditions.">مصرف برق تقریبی ۹ تا ۱۰ وات در شرایط کاری اعلام‌شده.</p></article>
+      <article class="card"><div class="num">03</div><h3 data-fa="مناسب فضای فروشگاهی" data-en="MADE FOR RETAIL">مناسب فضای فروشگاهی</h3><p data-fa="راهکاری متفاوت برای ویترین‌ها و فضای داخلی بوتیک‌ها." data-en="A distinctive display solution for storefronts and boutique interiors.">راهکاری متفاوت برای ویترین‌ها و فضای داخلی بوتیک‌ها.</p></article>
+    </div>
+  </div></section>
+
+  <section class="feature" id="technology"><div class="wrap feature-layout">
+    <div><div class="section-label">ENGINEERING / DESIGN</div><h2 class="section-title" data-fa="فناوری در خدمت نمایش بهتر" data-en="ENGINEERING MEETS PRESENTATION">فناوری در خدمت نمایش بهتر</h2>
+      <p data-fa="A20 حرکت مکانیکی را با نیازهای واقعی محیط فروشگاهی ترکیب می‌کند. در نسخه نهایی این بخش، تصاویر جزئیات محصول، ویدئوی عملکرد و توضیح فناوری قرار می‌گیرد." data-en="A20 combines mechanical motion with the practical needs of a retail environment. The final version will include product details, an operation video and a technology overview.">A20 حرکت مکانیکی را با نیازهای واقعی محیط فروشگاهی ترکیب می‌کند. در نسخه نهایی این بخش، تصاویر جزئیات محصول، ویدئوی عملکرد و توضیح فناوری قرار می‌گیرد.</p>
+    </div>
+    <div class="visual-placeholder"><div><strong>A20</strong><span data-fa="محل تصویر واقعی محصول" data-en="REAL PRODUCT IMAGE PLACEHOLDER">محل تصویر واقعی محصول</span></div></div>
+  </div></section>
+
+  <section id="specs"><div class="wrap">
+    <div class="section-label">TECHNICAL OVERVIEW</div><h2 class="section-title" data-fa="مشخصات فنی" data-en="TECHNICAL SPECIFICATIONS">مشخصات فنی</h2>
+    <div class="specs">
+      <div class="spec"><strong>220V</strong><span data-fa="ولتاژ کاری" data-en="OPERATING VOLTAGE">ولتاژ کاری</span></div>
+      <div class="spec"><strong>9–10W</strong><span data-fa="مصرف برق تقریبی" data-en="APPROX. POWER">مصرف برق تقریبی</span></div>
+      <div class="spec"><strong>~2m</strong><span data-fa="ابعاد تقریبی" data-en="APPROX. HEIGHT">ابعاد تقریبی</span></div>
+      <div class="spec"><strong>~20kg</strong><span data-fa="وزن تقریبی" data-en="APPROX. WEIGHT">وزن تقریبی</span></div>
+    </div>
+    <p class="intro" style="font-size:12px;margin-top:18px" data-fa="مقادیر فوق تقریبی هستند و پیش از انتشار نهایی باید با مشخصات تأییدشده محصول تطبیق داده شوند." data-en="Figures are approximate and should be verified against the final approved product specifications before publication.">مقادیر فوق تقریبی هستند و پیش از انتشار نهایی باید با مشخصات تأییدشده محصول تطبیق داده شوند.</p>
+  </div></section>
+
+  <section class="cta" id="contact"><div class="wrap">
+    <div class="section-label">LET'S CONNECT</div><h2 class="section-title" data-fa="برای همکاری آماده‌اید؟" data-en="READY TO WORK WITH A20?">برای همکاری آماده‌اید؟</h2>
+    <p data-fa="برای دریافت اطلاعات محصول، شرایط خرید یا اجاره و همکاری تجاری با ما در تماس باشید." data-en="Contact us for product information, purchase or rental inquiries, and business opportunities.">برای دریافت اطلاعات محصول، شرایط خرید یا اجاره و همکاری تجاری با ما در تماس باشید.</p>
+    <a class="btn" href="mailto:YOUR-EMAIL@example.com" data-fa="ارسال ایمیل" data-en="EMAIL US">ارسال ایمیل</a>
+    <p style="font-size:11px;color:#777" data-fa="اطلاعات تماس پس از دریافت ایمیل و شماره رسمی جایگزین می‌شود." data-en="Contact details will be updated once the official email and phone number are provided.">اطلاعات تماس پس از دریافت ایمیل و شماره رسمی جایگزین می‌شود.</p>
+  </div></section>
+</main>
+<footer><div class="wrap"><span>© A20 — INNOVATION FOR BETTER BUSINESS</span><span>ATTRACT. ENGAGE. SELL.</span></div></footer>
+<script>
+  let lang='fa';
+  const btn=document.getElementById('langBtn');
+  btn.addEventListener('click',()=>{
+    lang=lang==='fa'?'en':'fa';
+    document.documentElement.lang=lang;
+    document.documentElement.dir=lang==='fa'?'rtl':'ltr';
+    document.querySelectorAll('[data-fa]').forEach(el=>{el.textContent=el.dataset[lang]});
+    btn.textContent=lang==='fa'?'EN':'FA';
+  });
+</script>
+</body></html>
