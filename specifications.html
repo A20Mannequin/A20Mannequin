@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A20 | Technical Specifications</title>
+<style>
+:root{--gold:#c9a45c;--light:#e2c47e;--black:#080808;--muted:#aaa39a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--black);color:#f4f0e8;font-family:Arial,Tahoma,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}
+.container{width:min(1160px,90%);margin:auto}
+header{background:#080808;border-bottom:1px solid #29231a;position:sticky;top:0;z-index:10}
+.navbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{color:var(--gold);font-size:29px;font-weight:800;letter-spacing:4px}
+nav{display:flex;gap:25px;font-size:14px;color:#ddd}
+nav a:hover{color:var(--gold)}
+.lang-btn{background:none;color:var(--gold);border:1px solid var(--gold);padding:8px 17px;cursor:pointer}
+main{padding:75px 0}
+h1{text-align:center;font-size:clamp(32px,5vw,48px);margin-bottom:15px}
+h1 span{color:var(--gold)}
+.subtitle{text-align:center;color:var(--muted);margin:0 auto 50px}
+.spec-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.spec{background:#171717;border:1px solid #30291e;padding:30px 12px;text-align:center;transition:.2s}
+.spec:hover{border-color:var(--gold);transform:translateY(-4px)}
+.spec strong{display:block;color:var(--gold);font-size:24px;margin-bottom:8px}
+.spec span{color:var(--muted);font-size:14px}
+.note{max-width:800px;margin:55px auto 0;text-align:center;padding:30px;border:1px solid #6d5731;background:#111;color:#c4beb4}
+.note strong{color:var(--gold-light)}
+footer{border-top:1px solid #30291e;padding:25px;text-align:center;color:#817b72;font-size:12px}
+footer span{color:var(--gold)}
+@media(max-width:800px){
+.spec-grid{grid-template-columns:repeat(2,1fr)}
+.navbar{flex-wrap:wrap;padding:12px 0}
+nav{gap:12px;font-size:12px}
+}
+@media(max-width:480px){nav{width:100%;justify-content:space-between;order:3}}
+</style>
+</head>
+<body>
+<header>
+<div class="container navbar">
+<div class="logo">A20</div>
+<nav>
+<a href="index.html" data-fa="خانه" data-en="Home">خانه</a>
+<a href="product.html" data-fa="معرفی محصول" data-en="Product">معرفی محصول</a>
+<a href="specifications.html" data-fa="مشخصات فنی" data-en="Specifications">مشخصات فنی</a>
+<a href="gallery.html" data-fa="گالری" data-en="Gallery">گالری</a>
+<a href="contact.html" data-fa="تماس" data-en="Contact">تماس</a>
+</nav>
+<button class="lang-btn" onclick="toggleLanguage()">English</button>
+</div>
+</header>
+
+<main>
+<div class="container">
+<h1><span>A20</span> | <span data-fa="مشخصات فنی" data-en="Technical Specifications">مشخصات فنی</span></h1>
+<p class="subtitle" data-fa="اطلاعات فنی و ویژگی‌های اصلی مانکن متحرک هوشمند A20" data-en="Technical information and key features of the A20 Smart Moving Mannequin">اطلاعات فنی و ویژگی‌های اصلی مانکن متحرک هوشمند A20</p>
+
+<div class="spec-grid">
+<div class="spec"><strong>220V AC</strong><span data-fa="ولتاژ کاری" data-en="Operating Voltage">ولتاژ کاری</span></div>
+<div class="spec"><strong>~ 10 W</strong><span data-fa="مصرف برق تقریبی" data-en="Approx. Power Consumption">مصرف برق تقریبی</span></div>
+<div class="spec"><strong>~ 2 m</strong><span data-fa="ارتفاع تقریبی" data-en="Approx. Height">ارتفاع تقریبی</span></div>
+<div class="spec"><strong>~ 20 kg</strong><span data-fa="وزن تقریبی" data-en="Approx. Weight">وزن تقریبی</span></div>
+<div class="spec"><strong>Low Noise</strong><span data-fa="عملکرد کم‌صدا" data-en="Quiet Operation">عملکرد کم‌صدا</span></div>
+<div class="spec"><strong>6 Months</strong><span data-fa="مدت گارانتی" data-en="Warranty Period">مدت گارانتی</span></div>
+<div class="spec"><strong>Walking</strong><span data-fa="شبیه‌سازی حرکت راه رفتن" data-en="Walking Motion Simulation">شبیه‌سازی حرکت راه رفتن</span></div>
+<div class="spec"><strong>Quick</strong><span data-fa="نصب و راه‌اندازی سریع" data-en="Quick Setup">نصب و راه‌اندازی سریع</span></div>
+</div>
+
+<div class="note">
+<strong data-fa="طراحی هوشمند، نمایش متفاوت" data-en="Smart Design, Distinctive Display">طراحی هوشمند، نمایش متفاوت</strong>
+<p data-fa="A20 با ترکیب مهندسی مکانیک و الکترونیک، برای ایجاد تجربه‌ای متفاوت در نمایش پوشاک طراحی شده است." data-en="A20 combines mechanical and electronic engineering to create a distinctive fashion display experience.">A20 با ترکیب مهندسی مکانیک و الکترونیک، برای ایجاد تجربه‌ای متفاوت در نمایش پوشاک طراحی شده است.</p>
+</div>
+</div>
+</main>
+
+<footer><span>A20</span> | Smart Moving Mannequin<br>© 2026 A20. All Rights Reserved.</footer>
+<script>
+let currentLanguage="fa";
+function toggleLanguage(){
+currentLanguage=currentLanguage==="fa"?"en":"fa";
+document.documentElement.lang=currentLanguage;
+document.documentElement.dir=currentLanguage==="fa"?"rtl":"ltr";
+document.body.dir=currentLanguage==="fa"?"rtl":"ltr";
+document.querySelectorAll("[data-fa]").forEach(element=>{
+element.textContent=element.getAttribute("data-"+currentLanguage);
+});
+document.querySelector(".lang-btn").textContent=currentLanguage==="fa"?"English":"فارسی";
+}
+</script>
+</body>
+</html>
