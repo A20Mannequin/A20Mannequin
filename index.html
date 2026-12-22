@@ -2,616 +2,191 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A20 Smart Moving Mannequin - Innovation for Better Business">
-  <title>A20 | Smart Moving Mannequin</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A20 Smart Moving Mannequin">
+<title>A20 | Smart Moving Mannequin</title>
 
-  <style>
-    :root {
-      --gold: #c9a45c;
-      --gold-light: #e2c47e;
-      --black: #080808;
-      --panel: #141414;
-      --text: #f4f0e8;
-      --muted: #aaa39a;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      background: var(--black);
-      color: var(--text);
-      font-family: Arial, Tahoma, sans-serif;
-      line-height: 1.8;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(1160px, 90%);
-      margin: auto;
-    }
-
-    header {
-      border-bottom: 1px solid #29231a;
-      background: rgba(8,8,8,.96);
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-
-    .navbar {
-      min-height: 76px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .logo {
-      color: var(--gold);
-      font-size: 29px;
-      font-weight: 800;
-      letter-spacing: 4px;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-      color: #ddd;
-      font-size: 14px;
-    }
-
-    nav a:hover {
-      color: var(--gold);
-    }
-
-    .lang-btn {
-      background: transparent;
-      color: var(--gold);
-      border: 1px solid var(--gold);
-      padding: 8px 17px;
-      cursor: pointer;
-      border-radius: 3px;
-      font-size: 13px;
-    }
-
-    .hero {
-      padding: 75px 0 85px;
-      background:
-        radial-gradient(ellipse at 75% 35%, #282116 0%, transparent 55%),
-        #080808;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.1fr;
-      align-items: center;
-      gap: 55px;
-    }
-
-    .hero-image {
-      border: 1px solid var(--gold);
-      padding: 8px;
-      background: #111;
-      box-shadow: 0 15px 55px #000;
-    }
-
-    .hero-image img {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-
-    .eyebrow {
-      color: var(--gold);
-      letter-spacing: 3px;
-      font-size: 13px;
-      margin-bottom: 15px;
-    }
-
-    h1 {
-      font-size: clamp(34px, 5vw, 57px);
-      line-height: 1.25;
-      margin-bottom: 22px;
-    }
-
-    h1 span {
-      color: var(--gold);
-    }
-
-    .hero-description {
-      color: #c4beb4;
-      font-size: 17px;
-      max-width: 520px;
-      margin-bottom: 28px;
-    }
-
-    .tagline {
-      color: var(--gold-light);
-      font-size: 15px;
-      letter-spacing: 2px;
-      font-weight: bold;
-    }
-
-    .main-btn {
-      display: inline-block;
-      margin-top: 30px;
-      padding: 12px 27px;
-      background: var(--gold);
-      color: #111;
-      font-weight: bold;
-      border-radius: 2px;
-      transition: .2s;
-    }
-
-    .main-btn:hover {
-      background: var(--gold-light);
-      transform: translateY(-2px);
-    }
-
-    section {
-      padding: 85px 0;
-    }
-
-    .section-title {
-      text-align: center;
-      font-size: 32px;
-      margin-bottom: 14px;
-    }
-
-    .section-title span {
-      color: var(--gold);
-    }
-
-    .section-subtitle {
-      text-align: center;
-      color: var(--muted);
-      max-width: 650px;
-      margin: 0 auto 45px;
-    }
-
-    .about {
-      background: #0d0d0d;
-    }
-
-    .features {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-
-    .feature {
-      background: var(--panel);
-      border: 1px solid #30291e;
-      padding: 30px 24px;
-      text-align: center;
-      transition: .25s;
-    }
-
-    .feature:hover {
-      border-color: var(--gold);
-      transform: translateY(-5px);
-    }
-
-    .feature-icon {
-      color: var(--gold);
-      font-size: 32px;
-      margin-bottom: 12px;
-    }
-
-    .feature h3 {
-      color: var(--gold-light);
-      font-size: 19px;
-      margin-bottom: 12px;
-    }
-
-    .feature p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .technology {
-      background:
-        linear-gradient(120deg, #15120d, #090909 65%);
-      text-align: center;
-    }
-
-    .technology-panel {
-      max-width: 800px;
-      margin: auto;
-      padding: 40px;
-      border: 1px solid #6d5731;
-      background: #111;
-    }
-
-    .technology-panel .a20-mark {
-      color: var(--gold);
-      font-size: 65px;
-      font-weight: 800;
-      letter-spacing: 9px;
-      line-height: 1.4;
-    }
-
-    .technology-panel p {
-      color: #c4beb4;
-      max-width: 620px;
-      margin: 15px auto 0;
-    }
-
-    .specs {
-      background: #0d0d0d;
-    }
-
-    .spec-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 15px;
-    }
-
-    .spec {
-      background: #171717;
-      border: 1px solid #30291e;
-      padding: 23px 12px;
-      text-align: center;
-    }
-
-    .spec strong {
-      display: block;
-      color: var(--gold);
-      font-size: 23px;
-      margin-bottom: 5px;
-    }
-
-    .spec span {
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .contact {
-      text-align: center;
-      background:
-        radial-gradient(ellipse at center, #211a10, #080808 70%);
-    }
-
-    .contact p {
-      color: #c4beb4;
-      max-width: 650px;
-      margin: 15px auto;
-    }
-
-    footer {
-      border-top: 1px solid #30291e;
-      padding: 25px 0;
-      text-align: center;
-      color: #817b72;
-      font-size: 12px;
-    }
-
-    footer span {
-      color: var(--gold);
-    }
-
-    body[dir="ltr"] .hero-description,
-    body[dir="ltr"] .technology-panel p {
-      text-align: left;
-    }
-
-    @media (max-width: 800px) {
-      .hero-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
-      }
-
-      .hero-image {
-        max-width: 650px;
-        margin: auto;
-        grid-row: 1;
-      }
-
-      .features {
-        grid-template-columns: 1fr;
-      }
-
-      .spec-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      nav {
-        gap: 12px;
-        font-size: 12px;
-      }
-
-      .navbar {
-        flex-wrap: wrap;
-        padding: 12px 0;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .logo {
-        font-size: 24px;
-      }
-
-      nav {
-        order: 3;
-        width: 100%;
-        justify-content: space-between;
-      }
-
-      section {
-        padding: 60px 0;
-      }
-
-      .technology-panel {
-        padding: 25px 15px;
-      }
-
-      .technology-panel .a20-mark {
-        font-size: 48px;
-      }
-    }
-  </style>
+<style>
+:root {
+--gold:#c9a45c;
+--gold-light:#e2c47e;
+--black:#080808;
+--panel:#141414;
+--text:#f4f0e8;
+--muted:#aaa39a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+background:var(--black);
+color:var(--text);
+font-family:Arial,Tahoma,sans-serif;
+line-height:1.8;
+}
+a{color:inherit;text-decoration:none}
+.container{width:min(1160px,90%);margin:auto}
+header{
+border-bottom:1px solid #29231a;
+background:rgba(8,8,8,.96);
+position:sticky;top:0;z-index:10;
+}
+.navbar{
+min-height:76px;display:flex;
+align-items:center;justify-content:space-between;gap:20px;
+}
+.logo{color:var(--gold);font-size:29px;font-weight:800;letter-spacing:4px}
+nav{display:flex;align-items:center;gap:28px;color:#ddd;font-size:14px}
+nav a:hover{color:var(--gold)}
+.lang-btn{
+background:transparent;color:var(--gold);
+border:1px solid var(--gold);padding:8px 17px;
+cursor:pointer;border-radius:3px;font-size:13px;
+}
+.hero{
+padding:75px 0 85px;
+background:radial-gradient(ellipse at 75% 35%,#282116 0%,transparent 55%),#080808;
+}
+.hero-grid{
+display:grid;grid-template-columns:1fr 1.1fr;
+align-items:center;gap:55px;
+}
+.hero-image{
+border:1px solid var(--gold);padding:8px;
+background:#111;box-shadow:0 15px 55px #000;
+}
+.hero-image img{display:block;width:100%;height:auto}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:13px;margin-bottom:15px}
+h1{font-size:clamp(34px,5vw,57px);line-height:1.25;margin-bottom:22px}
+h1 span{color:var(--gold)}
+.hero-description{color:#c4beb4;font-size:17px;max-width:520px;margin-bottom:28px}
+.tagline{color:var(--gold-light);font-size:15px;letter-spacing:2px;font-weight:bold}
+.main-btn{
+display:inline-block;margin-top:30px;padding:12px 27px;
+background:var(--gold);color:#111;font-weight:bold;border-radius:2px;
+}
+.main-btn:hover{background:var(--gold-light)}
+section{padding:85px 0}
+.section-title{text-align:center;font-size:32px;margin-bottom:14px}
+.section-title span{color:var(--gold)}
+.section-subtitle{text-align:center;color:var(--muted);max-width:650px;margin:0 auto 45px}
+.about{background:#0d0d0d}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feature{
+background:var(--panel);border:1px solid #30291e;
+padding:30px 24px;text-align:center;transition:.25s;
+}
+.feature:hover{border-color:var(--gold);transform:translateY(-5px)}
+.feature-icon{color:var(--gold);font-size:32px;margin-bottom:12px}
+.feature h3{color:var(--gold-light);font-size:19px;margin-bottom:12px}
+.feature p{color:var(--muted);font-size:14px}
+.contact{text-align:center;background:radial-gradient(ellipse at center,#211a10,#080808 70%)}
+.contact p{color:#c4beb4;max-width:650px;margin:15px auto}
+footer{border-top:1px solid #30291e;padding:25px 0;text-align:center;color:#817b72;font-size:12px}
+footer span{color:var(--gold)}
+@media(max-width:800px){
+.hero-grid{grid-template-columns:1fr;gap:35px}
+.hero-image{max-width:650px;margin:auto;grid-row:1}
+.features{grid-template-columns:1fr}
+.navbar{flex-wrap:wrap;padding:12px 0}
+nav{gap:12px;font-size:12px}
+}
+@media(max-width:480px){
+.logo{font-size:24px}
+nav{order:3;width:100%;justify-content:space-between}
+section{padding:60px 0}
+}
+</style>
 </head>
 
 <body dir="rtl">
 
 <header>
-  <div class="container navbar">
-    <div class="logo">A20</div>
-
-    <nav>
-      <a href="#home" data-fa="خانه" data-en="Home">خانه</a>
-      <a href="#about" data-fa="معرفی محصول" data-en="About">معرفی محصول</a>
-      <a href="#specs" data-fa="مشخصات فنی" data-en="Specifications">مشخصات فنی</a>
-      <a href="#contact" data-fa="تماس" data-en="Contact">تماس</a>
-    </nav>
-
-    <button class="lang-btn" onclick="toggleLanguage()">English</button>
-  </div>
+<div class="container navbar">
+<div class="logo">A20</div>
+<nav>
+<a href="index.html" data-fa="خانه" data-en="Home">خانه</a>
+<a href="product.html" data-fa="معرفی محصول" data-en="Product">معرفی محصول</a>
+<a href="specifications.html" data-fa="مشخصات فنی" data-en="Specifications">مشخصات فنی</a>
+<a href="gallery.html" data-fa="گالری" data-en="Gallery">گالری</a>
+<a href="contact.html" data-fa="تماس" data-en="Contact">تماس</a>
+</nav>
+<button class="lang-btn" onclick="toggleLanguage()">English</button>
+</div>
 </header>
 
 <main>
+<section class="hero">
+<div class="container hero-grid">
+<div class="hero-text">
+<div class="eyebrow" data-fa="نسل جدید نمایش هوشمند پوشاک" data-en="THE NEW GENERATION OF SMART FASHION DISPLAY">نسل جدید نمایش هوشمند پوشاک</div>
+<h1><span>A20</span><br>
+<span data-fa="مانکن متحرک هوشمند" data-en="Smart Moving Mannequin">مانکن متحرک هوشمند</span></h1>
+<p class="hero-description" data-fa="A20 با شبیه‌سازی حرکت طبیعی راه رفتن انسان، تجربه‌ای متفاوت از نمایش پوشاک در فروشگاه‌ها و بوتیک‌ها ایجاد می‌کند." data-en="A20 simulates the natural walking motion of a human, creating a distinctive way to display fashion in boutiques and stores.">
+A20 با شبیه‌سازی حرکت طبیعی راه رفتن انسان، تجربه‌ای متفاوت از نمایش پوشاک در فروشگاه‌ها و بوتیک‌ها ایجاد می‌کند.
+</p>
+<div class="tagline">ATTRACT. ENGAGE. SELL.</div>
+<a href="product.html" class="main-btn" data-fa="بیشتر بدانید" data-en="Discover A20">بیشتر بدانید</a>
+</div>
+<div class="hero-image">
+<img src="a20-catalog.png" alt="A20 Smart Moving Mannequin">
+</div>
+</div>
+</section>
 
-  <section class="hero" id="home">
-    <div class="container hero-grid">
+<section class="about">
+<div class="container">
+<h2 class="section-title"><span data-fa="معرفی" data-en="Introducing">معرفی</span> <span>A20</span></h2>
+<p class="section-subtitle" data-fa="یک روش متفاوت برای جلب توجه مشتری و نمایش جذاب‌تر محصولات پوشاک." data-en="A new way to attract customers and present fashion products more effectively.">
+یک روش متفاوت برای جلب توجه مشتری و نمایش جذاب‌تر محصولات پوشاک.
+</p>
+<div class="features">
+<div class="feature">
+<div class="feature-icon">↗</div>
+<h3 data-fa="حرکت طبیعی" data-en="Natural Motion">حرکت طبیعی</h3>
+<p data-fa="شبیه‌سازی حرکت راه رفتن انسان برای ایجاد جلوه‌ای متفاوت و چشمگیر." data-en="Simulated human walking motion for a distinctive and eye-catching display.">شبیه‌سازی حرکت راه رفتن انسان برای ایجاد جلوه‌ای متفاوت و چشمگیر.</p>
+</div>
+<div class="feature">
+<div class="feature-icon">⚡</div>
+<h3 data-fa="مصرف برق پایین" data-en="Low Power Consumption">مصرف برق پایین</h3>
+<p data-fa="مصرف برق حدود ۱۰ وات برای استفاده اقتصادی و طولانی‌مدت." data-en="Approximately 10 watts of power consumption for economical, long-term operation.">مصرف برق حدود ۱۰ وات برای استفاده اقتصادی و طولانی‌مدت.</p>
+</div>
+<div class="feature">
+<div class="feature-icon">◆</div>
+<h3 data-fa="مناسب بوتیک‌ها" data-en="Made for Boutiques">مناسب بوتیک‌ها</h3>
+<p data-fa="راهکاری متفاوت برای جلب توجه مشتری و متمایز کردن فضای فروشگاه." data-en="A distinctive solution to attract customers and elevate the store experience.">راهکاری متفاوت برای جلب توجه مشتری و متمایز کردن فضای فروشگاه.</p>
+</div>
+</div>
+</div>
+</section>
 
-      <div class="hero-text">
-        <div class="eyebrow"
-             data-fa="نسل جدید نمایش هوشمند پوشاک"
-             data-en="THE NEW GENERATION OF SMART FASHION DISPLAY">
-          نسل جدید نمایش هوشمند پوشاک
-        </div>
-
-        <h1>
-          <span>A20</span><br>
-          <span data-fa="مانکن متحرک هوشمند"
-                data-en="Smart Moving Mannequin">
-            مانکن متحرک هوشمند
-          </span>
-        </h1>
-
-        <p class="hero-description"
-           data-fa="A20 با شبیه‌سازی حرکت طبیعی راه رفتن انسان، تجربه‌ای متفاوت از نمایش پوشاک در فروشگاه‌ها و بوتیک‌ها ایجاد می‌کند."
-           data-en="A20 simulates the natural walking motion of a human, creating a distinctive way to display fashion in boutiques and stores.">
-          A20 با شبیه‌سازی حرکت طبیعی راه رفتن انسان، تجربه‌ای متفاوت از نمایش پوشاک در فروشگاه‌ها و بوتیک‌ها ایجاد می‌کند.
-        </p>
-
-        <div class="tagline">ATTRACT. ENGAGE. SELL.</div>
-
-        <a href="#about" class="main-btn"
-           data-fa="بیشتر بدانید"
-           data-en="Discover A20">
-          بیشتر بدانید
-        </a>
-      </div>
-
-      <div class="hero-image">
-        <img src="a20-catalog.png"
-             alt="A20 Smart Moving Mannequin">
-      </div>
-
-    </div>
-  </section>
-
-  <section class="about" id="about">
-    <div class="container">
-
-      <h2 class="section-title">
-        <span data-fa="معرفی" data-en="Introducing">معرفی</span>
-        <span>A20</span>
-      </h2>
-
-      <p class="section-subtitle"
-         data-fa="یک روش متفاوت برای جلب توجه مشتری و نمایش جذاب‌تر محصولات پوشاک."
-         data-en="A new way to attract customers and present fashion products more effectively.">
-        یک روش متفاوت برای جلب توجه مشتری و نمایش جذاب‌تر محصولات پوشاک.
-      </p>
-
-      <div class="features">
-
-        <div class="feature">
-          <div class="feature-icon">↗</div>
-          <h3 data-fa="حرکت طبیعی" data-en="Natural Motion">حرکت طبیعی</h3>
-          <p data-fa="شبیه‌سازی حرکت راه رفتن انسان برای ایجاد جلوه‌ای متفاوت و چشمگیر."
-             data-en="Simulated human walking motion for a distinctive and eye-catching display.">
-            شبیه‌سازی حرکت راه رفتن انسان برای ایجاد جلوه‌ای متفاوت و چشمگیر.
-          </p>
-        </div>
-
-        <div class="feature">
-          <div class="feature-icon">⚡</div>
-          <h3 data-fa="مصرف برق پایین" data-en="Low Power Consumption">مصرف برق پایین</h3>
-          <p data-fa="مصرف برق حدود ۱۰ وات برای استفاده اقتصادی و طولانی‌مدت."
-             data-en="Approximately 10 watts of power consumption for economical, long-term operation.">
-            مصرف برق حدود ۱۰ وات برای استفاده اقتصادی و طولانی‌مدت.
-          </p>
-        </div>
-
-        <div class="feature">
-          <div class="feature-icon">◆</div>
-          <h3 data-fa="مناسب بوتیک‌ها" data-en="Made for Boutiques">مناسب بوتیک‌ها</h3>
-          <p data-fa="راهکاری متفاوت برای جلب توجه مشتری و متمایز کردن فضای فروشگاه."
-             data-en="A distinctive solution to attract customers and elevate the store experience.">
-            راهکاری متفاوت برای جلب توجه مشتری و متمایز کردن فضای فروشگاه.
-          </p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="technology">
-    <div class="container">
-      <h2 class="section-title">
-        <span data-fa="فناوری در خدمت" data-en="Technology Meets">فناوری در خدمت</span>
-        <span>A20</span>
-      </h2>
-
-      <p class="section-subtitle"
-         data-fa="ترکیب مهندسی مکانیک و الکترونیک برای خلق حرکتی متفاوت در نمایش پوشاک."
-         data-en="A combination of mechanical and electronic engineering to create a new dimension in fashion display.">
-        ترکیب مهندسی مکانیک و الکترونیک برای خلق حرکتی متفاوت در نمایش پوشاک.
-      </p>
-
-      <div class="technology-panel">
-        <div class="a20-mark">A20</div>
-        <p data-fa="طراحی شده برای نمایش متفاوت، جلب توجه بیشتر و ایجاد تجربه‌ای متمایز در فضای فروشگاه."
-           data-en="Designed to stand out, attract attention and create a distinctive retail experience.">
-          طراحی شده برای نمایش متفاوت، جلب توجه بیشتر و ایجاد تجربه‌ای متمایز در فضای فروشگاه.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section class="specs" id="specs">
-    <div class="container">
-
-      <h2 class="section-title">
-        <span data-fa="مشخصات" data-en="Technical">مشخصات</span>
-        <span data-fa="فنی" data-en="Specifications">فنی</span>
-      </h2>
-
-      <p class="section-subtitle"
-         data-fa="مشخصات اصلی محصول A20"
-         data-en="Key specifications of the A20 mannequin">
-        مشخصات اصلی محصول A20
-      </p>
-
-      <div class="spec-grid">
-
-        <div class="spec">
-          <strong>220V AC</strong>
-          <span data-fa="ولتاژ کاری" data-en="Operating Voltage">ولتاژ کاری</span>
-        </div>
-
-        <div class="spec">
-          <strong>10 W</strong>
-          <span data-fa="مصرف برق تقریبی" data-en="Approx. Power Consumption">مصرف برق تقریبی</span>
-        </div>
-
-        <div class="spec">
-          <strong>~ 2 m</strong>
-          <span data-fa="ارتفاع تقریبی" data-en="Approx. Height">ارتفاع تقریبی</span>
-        </div>
-
-        <div class="spec">
-          <strong>~ 20 kg</strong>
-          <span data-fa="وزن تقریبی" data-en="Approx. Weight">وزن تقریبی</span>
-        </div>
-
-        <div class="spec">
-          <strong>Low Noise</strong>
-          <span data-fa="عملکرد کم‌صدا" data-en="Quiet Operation">عملکرد کم‌صدا</span>
-        </div>
-
-        <div class="spec">
-          <strong>6 Months</strong>
-          <span data-fa="مدت گارانتی" data-en="Warranty">مدت گارانتی</span>
-        </div>
-
-        <div class="spec">
-          <strong>Walking</strong>
-          <span data-fa="شبیه‌سازی حرکت راه رفتن" data-en="Walking Motion Simulation">شبیه‌سازی حرکت راه رفتن</span>
-        </div>
-
-        <div class="spec">
-          <strong>Quick</strong>
-          <span data-fa="نصب و راه‌اندازی سریع" data-en="Quick Setup">نصب و راه‌اندازی سریع</span>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <div class="container">
-
-      <h2 class="section-title">
-        <span data-fa="با ما در ارتباط باشید"
-              data-en="Get in Touch">
-          با ما در ارتباط باشید
-        </span>
-      </h2>
-
-      <p data-fa="برای دریافت اطلاعات بیشتر درباره مانکن متحرک هوشمند A20 با ما در ارتباط باشید."
-         data-en="Contact us to learn more about the A20 Smart Moving Mannequin.">
-        برای دریافت اطلاعات بیشتر درباره مانکن متحرک هوشمند A20 با ما در ارتباط باشید.
-      </p>
-
-      <div class="tagline">INNOVATION FOR BETTER BUSINESS</div>
-
-    </div>
-  </section>
-
+<section class="contact">
+<div class="container">
+<h2 class="section-title"><span data-fa="A20؛ نوآوری برای کسب‌وکار بهتر" data-en="A20; Innovation for Better Business">A20؛ نوآوری برای کسب‌وکار بهتر</span></h2>
+<p data-fa="برای آشنایی بیشتر با محصول، صفحات دیگر سایت را مشاهده کنید." data-en="Explore the other pages to learn more about A20.">برای آشنایی بیشتر با محصول، صفحات دیگر سایت را مشاهده کنید.</p>
+<a href="product.html" class="main-btn" data-fa="معرفی محصول" data-en="Explore Product">معرفی محصول</a>
+</div>
+</section>
 </main>
 
 <footer>
-  <div class="container">
-    <span>A20</span> |
-    <span data-fa="مانکن متحرک هوشمند"
-          data-en="Smart Moving Mannequin">
-      مانکن متحرک هوشمند
-    </span>
-    <br>
-    © 2026 A20. All Rights Reserved.
-  </div>
+<div class="container">
+<span>A20</span> | <span data-fa="مانکن متحرک هوشمند" data-en="Smart Moving Mannequin">مانکن متحرک هوشمند</span>
+<br>© 2026 A20. All Rights Reserved.
+</div>
 </footer>
 
 <script>
-  let currentLanguage = "fa";
-
-  function toggleLanguage() {
-    currentLanguage = currentLanguage === "fa" ? "en" : "fa";
-
-    document.documentElement.lang = currentLanguage;
-    document.documentElement.dir =
-      currentLanguage === "fa" ? "rtl" : "ltr";
-
-    document.body.dir =
-      currentLanguage === "fa" ? "rtl" : "ltr";
-
-    document.querySelectorAll("[data-fa]").forEach(element => {
-      element.textContent =
-        element.getAttribute("data-" + currentLanguage);
-    });
-
-    document.querySelector(".lang-btn").textContent =
-      currentLanguage === "fa" ? "English" : "فارسی";
-  }
+let currentLanguage="fa";
+function toggleLanguage(){
+currentLanguage=currentLanguage==="fa"?"en":"fa";
+document.documentElement.lang=currentLanguage;
+document.documentElement.dir=currentLanguage==="fa"?"rtl":"ltr";
+document.body.dir=currentLanguage==="fa"?"rtl":"ltr";
+document.querySelectorAll("[data-fa]").forEach(element=>{
+element.textContent=element.getAttribute("data-"+currentLanguage);
+});
+document.querySelector(".lang-btn").textContent=currentLanguage==="fa"?"English":"فارسی";
+}
 </script>
 
 </body>
