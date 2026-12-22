@@ -64,17 +64,30 @@ nav{gap:12px;font-size:12px}
 
 <footer><span>A20</span> | Smart Moving Mannequin<br>© 2026 A20. All Rights Reserved.</footer>
 <script>
-let currentLanguage="fa";
-function toggleLanguage(){
-currentLanguage=currentLanguage==="fa"?"en":"fa";
-document.documentElement.lang=currentLanguage;
-document.documentElement.dir=currentLanguage==="fa"?"rtl":"ltr";
-document.body.dir=currentLanguage==="fa"?"rtl":"ltr";
-document.querySelectorAll("[data-fa]").forEach(element=>{
-element.textContent=element.getAttribute("data-"+currentLanguage);
-});
-document.querySelector(".lang-btn").textContent=currentLanguage==="fa"?"English":"فارسی";
+let currentLanguage = localStorage.getItem("a20-language") || "fa";
+
+function setLanguage(lang) {
+    currentLanguage = lang;
+
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "fa" ? "rtl" : "ltr";
+    document.body.dir = lang === "fa" ? "rtl" : "ltr";
+
+    document.querySelectorAll("[data-fa]").forEach(element => {
+        element.textContent = element.getAttribute("data-" + lang);
+    });
+
+    document.querySelector(".lang-btn").textContent =
+        lang === "fa" ? "English" : "فارسی";
+
+    localStorage.setItem("a20-language", lang);
 }
+
+function toggleLanguage() {
+    setLanguage(currentLanguage === "fa" ? "en" : "fa");
+}
+
+setLanguage(currentLanguage);
 </script>
 </body>
 </html>
