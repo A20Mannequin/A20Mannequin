@@ -222,6 +222,27 @@ font-size:12px;
 
 footer span{color:var(--gold)}
 
+.video-section{
+background:#080808;
+padding:75px 0;
+}
+
+.video-frame{
+max-width:850px;
+margin:auto;
+padding:8px;
+border:1px solid var(--gold);
+background:#111;
+box-shadow:0 15px 55px #000;
+}
+
+.video-frame video{
+display:block;
+width:100%;
+height:auto;
+border-radius:2px;
+}
+
 @media(max-width:800px){
 .hero-grid{grid-template-columns:1fr;gap:35px}
 .hero-image{max-width:650px;margin:auto;grid-row:1}
@@ -270,6 +291,29 @@ A20 با شبیه‌سازی حرکت طبیعی راه رفتن انسان، ت
 <div class="hero-image">
 <img src="a20-catalog.webp" alt="A20 Smart Moving Mannequin">
 </div>
+</div>
+</section>
+
+<section class="video-section">
+<div class="container">
+
+<h2 class="section-title">
+<span data-fa="حرکت واقعی A20" data-en="A20 in Motion">حرکت واقعی A20</span>
+</h2>
+
+<p class="section-subtitle"
+data-fa="حرکت طبیعی مانکن متحرک هوشمند A20 را مشاهده کنید."
+data-en="Experience the natural walking motion of the A20 Smart Moving Mannequin.">
+حرکت طبیعی مانکن متحرک هوشمند A20 را مشاهده کنید.
+</p>
+
+<div class="video-frame">
+<video controls playsinline preload="metadata">
+<source src="assets/a20-home-video.mp4" type="video/mp4">
+Your browser does not support video playback.
+</video>
+</div>
+
 </div>
 </section>
 
